@@ -34,3 +34,10 @@ Streamlit app for exploring customer revenue, regional and category growth, decl
 **Skills:** Python · Streamlit · Business Intelligence · Data Visualization · Customer Analytics
 
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)]([https://udify.app/agent/TH6YFKGMajRdoyNO](https://qm389challenge2-mevthhrmcjajqjxdvtggm5.streamlit.app/))
+
+### Identifying High-Value Rental Properties: Airbnb
+Linear regression Gradio app analyzing NYC sublease prices above $120 with a Groq chatbot.
+
+**Skills:** Python · Regression Modeling · Gradio · AI Chatbots
+
+[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://purdue.brightspace.com/d2l/common/viewFile.d2lfile/Database/NjI5NTk5MDg/Airbnb_App_Team1.ipynb?ou=1643025)
