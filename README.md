@@ -27,3 +27,10 @@ AI agent that helps county managers spot bottlenecks, prioritize Lean fixes, and
 **Skills:** Prompt Engineering · AI Agents · Lean Process Analysis · Python
 
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://udify.app/agent/TH6YFKGMajRdoyNO)
+
+### Interactive Dashboard for Nova Retail
+Streamlit app for exploring customer revenue, regional and category growth, decline signals, and data via an AI chatbot.
+
+**Skills:** Python · Streamlit · Business Intelligence · Data Visualization · Customer Analytics
+
+[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)]([https://udify.app/agent/TH6YFKGMajRdoyNO](https://qm389challenge2-mevthhrmcjajqjxdvtggm5.streamlit.app/))
