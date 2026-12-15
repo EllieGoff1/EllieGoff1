@@ -25,4 +25,5 @@ Projects:
 AI agent that helps county managers spot bottlenecks, prioritize Lean fixes, and run process and cost math.
 
 **Skills:** Prompt Engineering · AI Agents · Lean Process Analysis · Python
+
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://udify.app/agent/TH6YFKGMajRdoyNO)
