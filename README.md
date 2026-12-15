@@ -3,7 +3,7 @@
 
 - 📫 How to reach me **goff22@purdue.edu**
 
-- 📄 Know about my experiences [Digital Marketing Intern](Digital Marketing Intern)
+- 📄 Know about my experiences [Digital Marketing Intern]
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -13,8 +13,10 @@
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 About Me: I am an undergraduate student at Purdue University with a passion for marketing and analytical research. My experience includes customer-facing roles in retail and hospitality, which highlight my drive and appreciation for customer service, communication, and teamwork. I'm excited and eager to explore opportunities in brand marketing and market research.
+
 | B.S. Marketing and Data Analytics | Purdue University | 2027 |
 
 Skills:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
+Projects:
