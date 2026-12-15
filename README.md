@@ -15,6 +15,6 @@
 About Me: I am an undergraduate student at Purdue University with a passion for marketing and analytical research. My experience includes customer-facing roles in retail and hospitality, which highlight my drive and appreciation for customer service, communication, and teamwork. I'm excited and eager to explore opportunities in brand marketing and market research.
 | B.S. Marketing and Data Analytics | Purdue University | 2027 |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+Skills:
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
