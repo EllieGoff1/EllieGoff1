@@ -41,3 +41,11 @@ Linear regression Gradio app analyzing NYC sublease prices above $120 with a Gro
 **Skills:** Python · Regression Modeling · Gradio · AI Chatbots
 
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://purdue.brightspace.com/d2l/common/viewFile.d2lfile/Database/NjI5NTk5MDg/Airbnb_App_Team1.ipynb?ou=1643025)
+
+### USDA.gov Engagement Intelligence
+Streamlit analytics app filtering bot traffic, modeling engagement drivers, and mapping AI self-service priorities for USDA.gov.
+
+**Skills:** Python · Streamlit · Predictive Modeling · Web Analytics · AI Strategy
+
+[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://usdafinal-7j6dlganenh7vxmmtbjdqp.streamlit.app/)
+
