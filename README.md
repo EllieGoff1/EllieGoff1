@@ -14,4 +14,5 @@
 <p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 About Me: I am an undergraduate student at Purdue University with a passion for marketing and analytical research. My experience includes customer-facing roles in retail and hospitality, which highlight my drive and appreciation for customer service, communication, and teamwork. I'm excited and eager to explore opportunities in brand marketing and market research.
 | B.S. Marketing and Data Analytics | Purdue University | 2027 |
-[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
