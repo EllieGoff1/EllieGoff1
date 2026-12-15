@@ -18,9 +18,11 @@ About Me: I am an undergraduate student at Purdue University with a passion for 
 
 Skills:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+----------------------------------------------------
 
 Projects:
 ### Lean Improvement Advisor Agent
 AI agent that helps county managers spot bottlenecks, prioritize Lean fixes, and run process and cost math.
+
 **Skills:** Prompt Engineering · AI Agents · Lean Process Analysis · Python
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://udify.app/agent/TH6YFKGMajRdoyNO)
